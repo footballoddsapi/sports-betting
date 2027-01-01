@@ -205,6 +205,11 @@ Your key joins a request at the moment the request is made, so it stays on your 
 Two limits are worth knowing. The vendor's history begins in June 2020, and historical prices are a paid tier. The
 dataloader offers the seasons both sources publish, so an `OddsApiOddsSource` selection stays within what it can price.
 
+[`FootballOddsApiOddsSource`][sportsbet.sources.FootballOddsApiOddsSource] reads the pre-match odds of
+[FootballOddsAPI](https://footballoddsapi.com), for soccer only, with the totals and the Asian handicap of each
+bookmaker. Its history starts in August 2026, and its free `demo` key has the upcoming matches. The
+[sources guide](sources.md#footballoddsapioddssource) says what a season costs in requests.
+
 ### When two sources name a club differently
 
 This is easy to get wrong, and the mistake is silent, so read it carefully.
